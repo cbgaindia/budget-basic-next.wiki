@@ -2,7 +2,7 @@ The platform follows the structure of books, chapters and sections. That is, a b
 
 ![Budget Basics Content Type](https://budgetbasics.openbudgetsindia.org/api/uploads/book_chapter_section_8b01bacd96.png)
 
-## Book 
+# Book 
 Book here is the platform name, [Budgets Basics](https://budgetbasics.openbudgetsindia.org/). It gives us the ability to scale the same dashboard to multiple platforms.
 
 ## Chapter
